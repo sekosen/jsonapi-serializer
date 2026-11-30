@@ -2,7 +2,7 @@
 /* global describe, it */
 
 var expect = require('chai').expect;
-var _ = require('lodash');
+var _ = require('es-toolkit/compat');
 
 var JSONAPIDeserializer = require('../lib/deserializer');
 

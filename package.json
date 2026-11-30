@@ -1,6 +1,6 @@
 {
   "name": "@sk9078/jsonapi-serializer",
-  "version": "3.6.9",
+  "version": "3.6.10",
   "description": "A Node.js framework agnostic library for serializing your data to JSON API",
   "main": "index.js",
   "scripts": {
@@ -13,8 +13,8 @@
     "node": ">=0.12"
   },
   "dependencies": {
-    "inflected": "^1.1.6",
-    "lodash": "4.17.21"
+    "es-toolkit": "^1.46.0",
+    "inflected": "^1.1.6"
   },
   "devDependencies": {
     "chai": "^2.3.0",
